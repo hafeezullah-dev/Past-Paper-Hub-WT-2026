@@ -1,0 +1,425 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #064e3b;
+    font-size: 26px;
+}
+
+.logo span,
+footer span {
+    color: #16a34a;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #334155;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #15803d;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(135deg, #064e3b, #15803d);
+    color: white;
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.tagline {
+    color: #bbf7d0;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 25px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #86efac;
+    display: block;
+}
+
+.hero-content > p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #dcfce7;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    padding: 8px;
+    border-radius: 8px;
+    margin: 35px auto 15px;
+    max-width: 650px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box button {
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #15803d;
+}
+
+.search-hint {
+    font-size: 13px !important;
+}
+
+
+/* Section Headings */
+
+section:not(.hero) {
+    padding: 80px 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > span {
+    color: #16a34a;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    color: #064e3b;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* Department Cards */
+
+.department-container,
+.paper-container,
+.steps-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.department-card,
+.paper-card,
+.step-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.department-card:hover,
+.paper-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.department-icon,
+.paper-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.department-card h3,
+.paper-card h3 {
+    margin-bottom: 12px;
+    color: #064e3b;
+}
+
+.department-card p,
+.paper-card p {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.department-card a {
+    display: inline-block;
+    color: #15803d;
+    margin-top: 22px;
+    font-weight: bold;
+}
+
+
+/* Recent Papers */
+
+.recent-papers {
+    background: #f0fdf4;
+}
+
+.paper-container {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.paper-type {
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.paper-card h3 {
+    margin-top: 22px;
+}
+
+.paper-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 22px 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.paper-btn {
+    display: block;
+    text-align: center;
+    background: #064e3b;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.paper-btn:hover {
+    background: #15803d;
+}
+
+
+/* How It Works */
+
+.steps-container {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.step-card {
+    text-align: center;
+    border: none;
+}
+
+.step-number {
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 25px;
+    font-weight: bold;
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.step-card h3 {
+    color: #064e3b;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* Footer */
+
+footer {
+    background: #052e24;
+    color: white;
+    padding: 55px 20px 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-content p {
+    color: #cbd5e1;
+    margin-top: 15px;
+    max-width: 350px;
+    line-height: 1.6;
+}
+
+.footer-content h3 {
+    margin-bottom: 15px;
+}
+
+.footer-content a {
+    display: block;
+    color: #cbd5e1;
+    margin: 12px 0;
+}
+
+.footer-content a:hover {
+    color: #86efac;
+}
+
+.copyright {
+    border-top: 1px solid #334e45;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .department-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .paper-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding-top: 25px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 75px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .department-container,
+    .paper-container,
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+}

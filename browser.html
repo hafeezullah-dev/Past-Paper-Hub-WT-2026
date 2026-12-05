@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Papers | Past Paper Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="browser.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>Past Paper <span>Hub.</span></h2>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="browse.html" class="active">Browse Papers</a></li>
+
+                <li><a href="upload.html">Upload Paper</a></li>
+
+                <li><a href="About us.html">About Us</a></li>
+
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Page Heading -->
+
+    <section class="browse-hero">
+
+        <div class="browse-heading">
+
+            <span>ACADEMIC RESOURCE LIBRARY</span>
+
+            <h1>Browse Past Papers</h1>
+
+            <p>
+                Find, explore and download university examination
+                papers according to your academic requirements.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Browse Main Section -->
+
+    <main class="browse-main">
+
+
+        <!-- Search Section -->
+
+        <div class="browse-search">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by subject name or course code..."
+            >
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+
+        <!-- Filters -->
+
+        <div class="filter-section">
+
+            <div class="filter-heading">
+
+                <h3>Filter Papers</h3>
+
+                <button id="resetBtn">Clear Filters</button>
+
+            </div>
+
+
+            <div class="filter-container">
+
+
+                <div class="filter-group">
+
+                    <label for="department">Department</label>
+
+                    <select id="department">
+
+                        <option value="">All Departments</option>
+
+                        <option value="Computer Science">
+                            Computer Science
+                        </option>
+
+                        <option value="Business Administration">
+                            Business Administration
+                        </option>
+
+                        <option value="Natural Sciences">
+                            Natural Sciences
+                        </option>
+
+                        <option value="Social Sciences">
+                            Social Sciences
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="program">Program</label>
+
+                    <select id="program">
+
+                        <option value="">All Programs</option>
+
+                        <option value="BS Computer Science">
+                            BS Computer Science
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="semester">Semester</label>
+
+                    <select id="semester">
+
+                        <option value="">All Semesters</option>
+
+                        <option value="1">1st Semester</option>
+
+                        <option value="2">2nd Semester</option>
+
+                        <option value="3">3rd Semester</option>
+
+                        <option value="4">4th Semester</option>
+
+                        <option value="5">5th Semester</option>
+
+                        <option value="6">6th Semester</option>
+
+                        <option value="7">7th Semester</option>
+
+                        <option value="8">8th Semester</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="year">Year</label>
+
+                    <select id="year">
+
+                        <option value="">All Years</option>
+
+                        <option value="2025">2025</option>
+
+                        <option value="2024">2024</option>
+
+                        <option value="2023">2023</option>
+
+                        <option value="2022">2022</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="examType">Exam Type</label>
+
+                    <select id="examType">
+
+                        <option value="">All Exams</option>
+
+                        <option value="Midterm">Midterm</option>
+
+                        <option value="Final">Final</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Results Heading -->
+
+        <div class="results-heading">
+
+            <div>
+
+                <h2>Available Papers</h2>
+
+                <p>Explore examination papers from different semesters.</p>
+
+            </div>
+
+            <span id="resultCount">0 Papers Found</span>
+
+        </div>
+
+
+        <!-- Papers Display -->
+
+        <div class="papers-grid" id="papersContainer">
+
+            <!-- JavaScript will display papers here -->
+
+        </div>
+
+
+        <!-- No Results Message -->
+
+        <div class="no-results" id="noResults">
+
+            <h3>No Papers Found!</h3>
+
+            <p>Try changing your search or filters.</p>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>Past Paper <span>Hub.</span></h2>
+
+                <p>
+                    Your academic resource library.
+                    Find, explore and prepare smarter.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="browse.html">Browse Papers</a>
+
+                <a href="upload.html">Upload Paper</a>
+
+                <a href="about.html">About Us</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>© 2026 Past Paper Hub. All Rights Reserved.</p>
+
+            <p>Developed as a Web Technology Project - FUUAST</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+    <script src="js/browse.js"></script>
+
+</body>
+
+</html>
